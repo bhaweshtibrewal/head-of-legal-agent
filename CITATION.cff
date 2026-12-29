@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "Head of Legal Agent"
+abstract: "Head of Legal Agent: AI legal operations agent. It answers legal questions from quoted sources with options and a one-line risk, keeps legal pages true and logs every decision. Process only, not legal advice. Works in Claude Code and any agent that reads AGENTS.md. Free and open source under Apache-2.0."
+authors:
+  - given-names: "Bhawesh"
+    family-names: "Tibrewal"
+repository-code: "https://github.com/bhaweshtibrewal/head-of-legal-agent"
+url: "https://github.com/bhaweshtibrewal/xtarvrse-skills"
+license: Apache-2.0
+version: "0.1.0"
+date-released: 2026-12-30
+keywords:
+  - "AI legal operations agent"
+  - "legal research with sources"
+  - "terms and privacy page review"
+  - "legal decision log"
+  - "legal risk options"
+  - "startup legal process"
+  - "Claude Code skill for legal"
+  - "AI agent skill"
+  - "Agent Skills format"
+  - "Claude skill"
+  - "Claude Code skill"
+  - "ChatGPT skill"
+  - "Gemini skill"
+  - "Codex skill"
+  - "AGENTS.md"

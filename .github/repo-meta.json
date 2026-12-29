@@ -1,0 +1,27 @@
+{
+  "description": "Head of Legal Agent: AI legal operations agent, an AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. It answers legal questions by quoting the governing text, then gives options, one recommendation and the risk in one line. Free under Apache-2.0.",
+  "homepage": "https://github.com/bhaweshtibrewal/xtarvrse-skills",
+  "topics": [
+    "legal",
+    "legal-ops",
+    "legal-research",
+    "privacy-policy",
+    "terms-of-service",
+    "compliance",
+    "risk-management",
+    "startup-legal",
+    "decision-log",
+    "agent-skills",
+    "claude-skills",
+    "claude-code-skill",
+    "agents-md",
+    "codex-skills",
+    "chatgpt-skills",
+    "gemini-skills",
+    "cursor-skills",
+    "copilot-skills",
+    "ai-agent-skills",
+    "xtarvrse"
+  ],
+  "social_preview": "assets/social-preview.png"
+}

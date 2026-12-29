@@ -1,0 +1,40 @@
+# Head of Legal Agent
+
+> Head of Legal Agent: AI legal operations agent, an AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. It answers legal questions by quoting the governing text, then gives options, one recommendation and the risk in one line. Free under Apache-2.0.
+
+Head of Legal Agent is part of Xtarvrse Skills (https://github.com/bhaweshtibrewal/xtarvrse-skills).
+Made by Bhawesh Tibrewal. Source: https://github.com/bhaweshtibrewal/head-of-legal-agent. Apache-2.0. See NOTICE.
+Made by Bhawesh Tibrewal (https://github.com/bhaweshtibrewal). Help: https://www.linkedin.com/in/bhaweshtibrewal
+Licence: Apache-2.0. Version: 0.1.0. The skill file is the source of truth for the workflow.
+
+Self-setup: on first use it reads .crew/profile.md and .crew/head-of-legal-agent.md, detects what it can and asks at most 5 questions with defaults; "reconfigure" asks again.
+## Use it with
+
+- Claude Code, the Claude apps and the Claude API: load `skills/head-of-legal-agent/SKILL.md` (Agent Skills format)
+- ChatGPT (Business, Enterprise, Healthcare and Edu) and the Gemini app: upload the skill folder as a skill
+- Codex, Antigravity, Gemini CLI, Cursor (now Grok Build), GitHub Copilot, Devin Desktop, OpenCode and goose: copy the folder into `.agents/skills/`
+- Any other agent: follow `AGENTS.md`
+
+## Docs
+
+- [README](https://github.com/bhaweshtibrewal/head-of-legal-agent/blob/main/README.md): what it does, example prompts, FAQ and every install route
+- [SKILL.md](https://github.com/bhaweshtibrewal/head-of-legal-agent/blob/main/skills/head-of-legal-agent/SKILL.md): the full workflow in Agent Skills format
+- [AGENTS.md](https://github.com/bhaweshtibrewal/head-of-legal-agent/blob/main/AGENTS.md): the same workflow as plain instructions for agents that do not load skills
+- [authority-request-checklist.md](https://github.com/bhaweshtibrewal/head-of-legal-agent/blob/main/skills/head-of-legal-agent/references/authority-request-checklist.md): reference the skill loads on demand
+- [legal-opinion-template.md](https://github.com/bhaweshtibrewal/head-of-legal-agent/blob/main/skills/head-of-legal-agent/references/legal-opinion-template.md): reference the skill loads on demand
+- [release-legal-check.md](https://github.com/bhaweshtibrewal/head-of-legal-agent/blob/main/skills/head-of-legal-agent/references/release-legal-check.md): reference the skill loads on demand
+- [weekly-review-template.md](https://github.com/bhaweshtibrewal/head-of-legal-agent/blob/main/skills/head-of-legal-agent/references/weekly-review-template.md): reference the skill loads on demand
+- [open-source-licences.md](https://github.com/bhaweshtibrewal/head-of-legal-agent/blob/main/skills/head-of-legal-agent/references/open-source-licences.md): reference the skill loads on demand
+- [public-document-set.md](https://github.com/bhaweshtibrewal/head-of-legal-agent/blob/main/skills/head-of-legal-agent/references/public-document-set.md): reference the skill loads on demand
+- [worked-example.md](https://github.com/bhaweshtibrewal/head-of-legal-agent/blob/main/skills/head-of-legal-agent/references/worked-example.md): reference the skill loads on demand
+
+## Install
+
+- Skills installer: `npx skills add bhaweshtibrewal/head-of-legal-agent`
+- Claude Code: `/plugin marketplace add bhaweshtibrewal/head-of-legal-agent` then `/plugin install head-of-legal-agent@head-of-legal-agent`
+
+## Optional
+
+- [CHANGELOG](https://github.com/bhaweshtibrewal/head-of-legal-agent/blob/main/CHANGELOG.md): release notes
+- [LICENSE](https://github.com/bhaweshtibrewal/head-of-legal-agent/blob/main/LICENSE): Apache License 2.0
+- [CITATION.cff](https://github.com/bhaweshtibrewal/head-of-legal-agent/blob/main/CITATION.cff): how to cite this repo

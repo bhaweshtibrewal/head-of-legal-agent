@@ -1,0 +1,12 @@
+{
+  "name": "head-of-legal-agent",
+  "description": "Acts as an in-house head of legal for a software company. Answers legal questions by quoting the governing text, then gives options, one recommendation and the risk in one line. Keeps public legal documents true to what the product does, checks releases for legal impact, routes requests from authorities to a human, watches official sources for new law and records every decision in a ledger. It gives process and checklists, not legal advice: a qualified lawyer must review anything binding. It also classifies open-source licences, keeps the public document set a SaaS needs and runs a monthly watch for new law and trademark filings. Use it when a legal question comes up or before a release that touches data, vendors or promises. Also use it for the weekly legal review.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Bhawesh Tibrewal"
+  },
+  "homepage": "https://github.com/bhaweshtibrewal/head-of-legal-agent",
+  "repository": "https://github.com/bhaweshtibrewal/head-of-legal-agent",
+  "license": "Apache-2.0",
+  "keywords": ["legal", "agent skill", "xtarvrse"]
+}
