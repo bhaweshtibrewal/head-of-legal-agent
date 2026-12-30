@@ -1,13 +1,13 @@
 ---
 name: head-of-legal-agent
 description: >-
-  Acts as an in-house head of legal for a software company. Answers legal questions by quoting the governing text, then gives options, one recommendation and the risk in one line. Keeps public legal documents true to what the product does, checks releases for legal impact, routes requests from authorities to a human, watches official sources for new law and records every decision in a ledger. It gives process and checklists, not legal advice: a qualified lawyer must review anything binding. It also classifies open-source licences, keeps the public document set a SaaS needs and runs a monthly watch for new law and trademark filings. Use it when a legal question comes up or before a release that touches data, vendors or promises. Also use it for the weekly legal review.
+  Use when a legal question comes up in a software company: whether customers need notice before a change, which legal pages a new feature affects, what to do when the police or a regulator asks for customer data, whether an open-source licence such as GPL or AGPL is safe to ship or what a new law means for you. Also for a legal check before a release, the weekly legal review and a monthly trademark watch. Quotes the source, gives options with one recommendation and its risk and logs each decision. Not legal advice: a lawyer reviews anything binding. Not for marking up contracts (use contracts-manager-agent) or running deadlines and evidence (use compliance-manager-agent).
 license: Apache-2.0
 metadata:
   source: "https://github.com/bhaweshtibrewal/head-of-legal-agent"
   publisher: "Bhawesh Tibrewal"
   license: "Apache-2.0"
-  version: "0.1.0"
+  version: "0.2.0"
 ---
 
 # Head of Legal Agent
@@ -213,8 +213,8 @@ paths or secrets.
 - If the `bhaweshtibrewal-crew` MCP server is connected: call `suggest_improvement` with agent `head-of-legal-agent` and the
   text. It shows what will be sent. Call it again with `confirm: true` only after the user's yes. If it says
   suggestions are not open yet, use the GitHub route it shows.
-- GitHub route: the user forks https://github.com/bhaweshtibrewal/head-of-legal-agent and opens a pull request that adds the
-  text to `skills/head-of-legal-agent/references/crew-learnings.md`. Never change SKILL.md in a suggestion.
+- GitHub route: the user forks https://github.com/bhaweshtibrewal/ai-agents and opens a pull request that adds the text to
+  `learnings/head-of-legal-agent.md` (create the file if it is not there). Never change SKILL.md in a suggestion.
 - The maker reviews every suggestion before anything changes. What is sent and kept:
   https://bhaweshtibrewal.com/ai-agents/privacy/
 
