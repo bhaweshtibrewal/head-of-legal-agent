@@ -1,6 +1,6 @@
 {
   "name": "head-of-legal-agent",
-  "description": "Use when a legal question comes up in a software company: whether customers need notice before a change, which legal pages a new feature affects, what to do when the police or a regulator asks for customer data, whether an open-source licence such as GPL or AGPL is safe to ship or what a new law means for you. Also for a legal check before a release, the weekly legal review and a monthly trademark watch. Quotes the source, gives options with one recommendation and its risk and logs each decision. Not legal advice: a lawyer reviews anything binding. Not for marking up contracts (use contracts-manager-agent) or running deadlines and evidence (use compliance-manager-agent).",
+  "description": "Use when a legal question comes up in a software company: whether you are allowed to do something, such as send SMS or WhatsApp offers to old customers, whether customers need notice before a change, which legal pages a new feature affects, what to do when the police or a regulator asks for customer data, whether an open-source licence such as GPL or AGPL is safe to ship or what a new law means for you. Also for a legal check before a release, the weekly legal review and a monthly trademark watch. Quotes the source, gives options with one recommendation and its risk and logs each decision. Not legal advice: a lawyer reviews anything binding. Not for marking up contracts (use contracts-manager-agent) or running deadlines and evidence (use compliance-manager-agent).",
   "owner": {
     "name": "Bhawesh Tibrewal"
   },
@@ -8,7 +8,7 @@
     {
       "name": "head-of-legal-agent",
       "source": "./",
-      "description": "Use when a legal question comes up in a software company: whether customers need notice before a change, which legal pages a new feature affects, what to do when the police or a regulator asks for customer data, whether an open-source licence such as GPL or AGPL is safe to ship or what a new law means for you. Also for a legal check before a release, the weekly legal review and a monthly trademark watch. Quotes the source, gives options with one recommendation and its risk and logs each decision. Not legal advice: a lawyer reviews anything binding. Not for marking up contracts (use contracts-manager-agent) or running deadlines and evidence (use compliance-manager-agent)."
+      "description": "Use when a legal question comes up in a software company: whether you are allowed to do something, such as send SMS or WhatsApp offers to old customers, whether customers need notice before a change, which legal pages a new feature affects, what to do when the police or a regulator asks for customer data, whether an open-source licence such as GPL or AGPL is safe to ship or what a new law means for you. Also for a legal check before a release, the weekly legal review and a monthly trademark watch. Quotes the source, gives options with one recommendation and its risk and logs each decision. Not legal advice: a lawyer reviews anything binding. Not for marking up contracts (use contracts-manager-agent) or running deadlines and evidence (use compliance-manager-agent)."
     }
   ]
 }
