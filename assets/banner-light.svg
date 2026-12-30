@@ -116,27 +116,27 @@
 <line x1="1116.0" y1="211.6" x2="1177.8" y2="259.1" stroke="#475569" stroke-opacity="0.4" stroke-width="1.2"/>
 <line x1="1057.0" y1="349.6" x2="1121.5" y2="241.8" stroke="#475569" stroke-opacity="0.4" stroke-width="1.2"/>
 <line x1="1057.0" y1="349.6" x2="915.1" y2="321.9" stroke="#475569" stroke-opacity="0.4" stroke-width="1.2"/>
-<circle cx="1121.5" cy="241.8" r="20" fill="url(#halo)"/>
+<circle cx="1121.5" cy="241.8" r="20" fill="#475569" fill-opacity=".14"/>
 <circle cx="1121.5" cy="241.8" r="4.2" fill="#475569"/>
-<circle cx="1121.5" cy="241.8" r="9" fill="none" stroke="#475569" stroke-opacity=".45"/>
-<circle cx="1177.8" cy="259.1" r="20" fill="url(#halo)"/>
+<circle cx="1121.5" cy="241.8" r="9" fill="none" stroke="#475569" stroke-opacity=".5"/>
+<circle cx="1177.8" cy="259.1" r="20" fill="#475569" fill-opacity=".14"/>
 <circle cx="1177.8" cy="259.1" r="4.2" fill="#475569"/>
-<circle cx="1177.8" cy="259.1" r="9" fill="none" stroke="#475569" stroke-opacity=".45"/>
-<circle cx="915.1" cy="321.9" r="20" fill="url(#halo)"/>
+<circle cx="1177.8" cy="259.1" r="9" fill="none" stroke="#475569" stroke-opacity=".5"/>
+<circle cx="915.1" cy="321.9" r="20" fill="#475569" fill-opacity=".14"/>
 <circle cx="915.1" cy="321.9" r="4.2" fill="#475569"/>
-<circle cx="915.1" cy="321.9" r="9" fill="none" stroke="#475569" stroke-opacity=".45"/>
-<circle cx="913.4" cy="134.6" r="20" fill="url(#halo)"/>
+<circle cx="915.1" cy="321.9" r="9" fill="none" stroke="#475569" stroke-opacity=".5"/>
+<circle cx="913.4" cy="134.6" r="20" fill="#475569" fill-opacity=".14"/>
 <circle cx="913.4" cy="134.6" r="4.2" fill="#475569"/>
-<circle cx="913.4" cy="134.6" r="9" fill="none" stroke="#475569" stroke-opacity=".45"/>
-<circle cx="713.7" cy="245.1" r="20" fill="url(#halo)"/>
+<circle cx="913.4" cy="134.6" r="9" fill="none" stroke="#475569" stroke-opacity=".5"/>
+<circle cx="713.7" cy="245.1" r="20" fill="#475569" fill-opacity=".14"/>
 <circle cx="713.7" cy="245.1" r="4.2" fill="#475569"/>
-<circle cx="713.7" cy="245.1" r="9" fill="none" stroke="#475569" stroke-opacity=".45"/>
-<circle cx="1116.0" cy="211.6" r="20" fill="url(#halo)"/>
+<circle cx="713.7" cy="245.1" r="9" fill="none" stroke="#475569" stroke-opacity=".5"/>
+<circle cx="1116.0" cy="211.6" r="20" fill="#475569" fill-opacity=".14"/>
 <circle cx="1116.0" cy="211.6" r="4.2" fill="#475569"/>
-<circle cx="1116.0" cy="211.6" r="9" fill="none" stroke="#475569" stroke-opacity=".45"/>
-<circle cx="1057.0" cy="349.6" r="20" fill="url(#halo)"/>
+<circle cx="1116.0" cy="211.6" r="9" fill="none" stroke="#475569" stroke-opacity=".5"/>
+<circle cx="1057.0" cy="349.6" r="20" fill="#475569" fill-opacity=".14"/>
 <circle cx="1057.0" cy="349.6" r="4.2" fill="#475569"/>
-<circle cx="1057.0" cy="349.6" r="9" fill="none" stroke="#475569" stroke-opacity=".45"/>
+<circle cx="1057.0" cy="349.6" r="9" fill="none" stroke="#475569" stroke-opacity=".5"/>
 <circle cx="735.0" cy="373.9" r="0.9" fill="#7A766E" fill-opacity=".5"/>
 <circle cx="618.7" cy="324.1" r="0.8" fill="#7A766E" fill-opacity=".5"/>
 <circle cx="1263.2" cy="65.9" r="1.1" fill="#7A766E" fill-opacity=".5"/>
@@ -200,9 +200,9 @@
 <rect width="1280" height="400" fill="url(#fade)"/>
 </g>
 <rect x=".5" y=".5" width="1279" height="399" rx="18" fill="none" stroke="#E2DED6"/>
-<rect x="56" y="52" width="269" height="30" rx="15" fill="#F1EFEA" stroke="#E2DED6"/>
+<rect x="56" y="52" width="395" height="30" rx="15" fill="#F1EFEA" stroke="#E2DED6"/>
 <circle cx="73" cy="67" r="4.5" fill="#475569"/>
-<text x="87" y="72" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" letter-spacing="1.4" fill="#45433F">XTARVRSE SKILLS  ·  LEGAL</text>
+<text x="87" y="72" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" letter-spacing="1.4" fill="#45433F">BHAWESH TIBREWAL  ·  AI AGENT  ·  LEGAL</text>
 <text x="53" y="189" font-family="Geist, Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="60" font-weight="700" letter-spacing="-1.8" fill="#0E0E11">Head of Legal Agent</text>
 <text x="56" y="236" font-family="Geist, Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" fill="#45433F">Legal questions answered from quoted sources, not legal advice</text>
 <rect x="56.5" y="303.5" width="545" height="41" rx="20" fill="#F1EFEA" stroke="#E2DED6"/>
