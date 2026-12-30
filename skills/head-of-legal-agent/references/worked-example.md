@@ -23,7 +23,7 @@ Invented company and numbers. No real law is quoted here: every legal point is m
 
 ## Options
 
-1. **Give 30 days notice, then move.** Recommended. Risk: the move slips by two weeks.
+1. **Give 30 days notice, then move.** Recommended. Risk: the move cannot start before the 30 days are over.
 2. Move now and send notice the same day. Risk: breaks section 9 of our own terms.
 3. Keep Country Y customers in Region A. Risk: two databases to run.
 
