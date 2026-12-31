@@ -13,7 +13,7 @@ which owns dependency tooling. You judge the result.
 | Permissive | MIT, BSD, Apache-2.0, ISC | Keep the copyright and licence text. Apache-2.0 also asks you to keep its NOTICE file and state changes. |
 | Weak copyleft | LGPL, MPL-2.0, EPL | Changes to the covered files must be shared under the same licence. Linking from your own code is usually fine. Read the exact linking terms. |
 | Strong copyleft | GPL-2.0, GPL-3.0 | If you distribute a binary that includes it, the whole combined work may need to be offered as source under the GPL. |
-| Network copyleft | AGPL-3.0, SSPL | Users who reach the software over a network may be owed the source. This can catch a SaaS. |
+| Network copyleft | AGPL-3.0 | "if you modify the Program, your modified version must prominently offer all users interacting with it remotely through a computer network" the source ([section 13](https://www.gnu.org/licenses/agpl-3.0.txt), read 31 December 2026). An unmodified copy does not trigger this sentence. What counts as modified or as one program with yours is a question for a lawyer. SSPL is a different, wider licence: read it. |
 | No licence | No licence file, "all rights reserved" | No permission to use. Ask the author or replace it. |
 
 ## What each way of shipping triggers
@@ -21,7 +21,7 @@ which owns dependency tooling. You judge the result.
 | You ship | Permissive | Weak copyleft | Strong copyleft | Network copyleft |
 |---|---|---|---|---|
 | A binary or app download | Attribution | Share changes to covered files | Source of the combined work may be owed | Same as strong |
-| A hosted service (SaaS) | Attribution if any code reaches the user | Usually none for server code | Usually none for server code | Source may be owed to network users |
+| A hosted service (SaaS) | Attribution if any code reaches the user | Usually none for server code | Usually none for server code | Source owed to network users of a version you modified |
 | A library others install | Attribution | Your users inherit the terms | Your users inherit the terms | Your users inherit the terms |
 
 ## Attribution steps

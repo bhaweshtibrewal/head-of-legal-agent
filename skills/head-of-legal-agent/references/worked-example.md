@@ -1,4 +1,40 @@
-# Worked example: moving the database to a new region
+# Worked example 1: a small app on two AI providers
+
+Invented company. The provider rules are real quotes, read on 31 December 2026.
+
+Letterfox is one person in Lisbon. Her app writes replies to customer emails. It calls Gemini on the free quota for short texts and
+OpenAI for long ones. Users are mostly in Portugal and Spain and paste their customers' emails.
+
+She says: "We are on Gemini and OpenAI. Anything legal before launch?" The code shows both keys and no billing account.
+
+```text
+$ python3 scripts/provider_rules.py check --uses gemini,openai --free gemini --eu-users yes --personal yes \
+    --minors no --chatbot no --high-stakes no --trains-model no --resells no
+STOP: your answers break these rules
+  gemini: The free quota may not serve users in the EEA, Switzerland or the UK. Turn on billing first.
+  gemini: No personal or confidential data through the free quota. People may read it.
+DO before launch
+  openai: Your privacy page names OpenAI and the logs it keeps for up to 30 days. [wording W3]
+  gemini: Your privacy page names Google and the 55 days it keeps data to catch abuse. [wording W3]
+14 rules of 2 provider(s) checked: 2 stop, 2 to do, 0 open. Terms read on 2026-12-31.
+```
+
+Shortened: the script also prints each quote and its link, and what is good to know.
+
+| Option | Risk |
+|---|---|
+| **1. Turn on billing for Gemini today. Recommended.** | It costs money per call from the first day |
+| 2. Send everything to OpenAI and drop Gemini | One provider: if it is down, the app is down |
+| 3. Launch as it is | Breaks two written rules, and customers' emails can be read by reviewers |
+
+What would change the pick: a contract with Google that says otherwise. She picks 1 and pastes W3 twice into her privacy page, with
+30 and 55 days. No lawyer has checked it. The data protection side goes to one, because her users' customers are people in the EU.
+
+```text
+31 Dec 2026: May we launch on the free Gemini quota? Decided: option 1, billing on first. By: the founder, "turn it on now". Source: https://ai.google.dev/gemini-api/terms. Lawyer: none.
+```
+
+# Worked example 2: moving the database to a new region
 
 Invented company and numbers. No real law is quoted here: every legal point is marked `[verify]` to show the format.
 

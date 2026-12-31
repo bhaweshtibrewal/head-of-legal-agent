@@ -5,9 +5,9 @@
 Head of Legal Agent is part of Bhawesh Tibrewal's AI Crew (https://github.com/bhaweshtibrewal/ai-agents).
 Made by Bhawesh Tibrewal. Source: https://github.com/bhaweshtibrewal/head-of-legal-agent. Apache-2.0. See NOTICE.
 Made by Bhawesh Tibrewal (https://github.com/bhaweshtibrewal). Help: https://www.linkedin.com/in/bhaweshtibrewal
-Licence: Apache-2.0. Version: 0.4.0. The skill file is the source of truth for the workflow.
+Licence: Apache-2.0. Version: 0.5.0. The skill file is the source of truth for the workflow.
 
-Self-setup: on first use it reads .crew/profile.md and .crew/head-of-legal-agent.md, detects what it can and asks at most 5 questions with defaults; "reconfigure" asks again.
+Self-setup: on first use it reads .crew/profile.md and .crew/head-of-legal-agent.md, detects what it can and asks at most 3 questions with defaults; "reconfigure" asks again.
 ## Use it with
 
 - Claude Code, the Claude apps and the Claude API: load `skills/head-of-legal-agent/SKILL.md` (Agent Skills format)
@@ -20,6 +20,8 @@ Self-setup: on first use it reads .crew/profile.md and .crew/head-of-legal-agent
 - [README](https://github.com/bhaweshtibrewal/head-of-legal-agent/blob/main/README.md): what it does, example prompts, FAQ and every install route
 - [SKILL.md](https://github.com/bhaweshtibrewal/head-of-legal-agent/blob/main/skills/head-of-legal-agent/SKILL.md): the full workflow in Agent Skills format
 - [AGENTS.md](https://github.com/bhaweshtibrewal/head-of-legal-agent/blob/main/AGENTS.md): the same workflow as plain instructions for agents that do not load skills
+- [ai-provider-rules.md](https://github.com/bhaweshtibrewal/head-of-legal-agent/blob/main/skills/head-of-legal-agent/references/ai-provider-rules.md): what nine AI providers' terms ask of you, with ready texts
+- [provider_rules.py](https://github.com/bhaweshtibrewal/head-of-legal-agent/blob/main/skills/head-of-legal-agent/scripts/provider_rules.py): standard-library script the skill runs
 - [authority-request-checklist.md](https://github.com/bhaweshtibrewal/head-of-legal-agent/blob/main/skills/head-of-legal-agent/references/authority-request-checklist.md): reference the skill loads on demand
 - [legal-opinion-template.md](https://github.com/bhaweshtibrewal/head-of-legal-agent/blob/main/skills/head-of-legal-agent/references/legal-opinion-template.md): reference the skill loads on demand
 - [release-legal-check.md](https://github.com/bhaweshtibrewal/head-of-legal-agent/blob/main/skills/head-of-legal-agent/references/release-legal-check.md): reference the skill loads on demand

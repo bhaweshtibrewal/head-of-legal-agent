@@ -1,0 +1,488 @@
+{
+ "read_on": "2026-12-31",
+ "pages": {
+  "openai-services": {
+   "url": "https://openai.com/policies/services-agreement/",
+   "effective": "2026-01-01"
+  },
+  "openai-data": {
+   "url": "https://developers.openai.com/api/docs/guides/your-data",
+   "effective": ""
+  },
+  "openai-usage": {
+   "url": "https://openai.com/policies/usage-policies/",
+   "effective": "2026-12-17"
+  },
+  "anthropic-comm": {
+   "url": "https://www.anthropic.com/legal/commercial-terms",
+   "effective": "2025-06-17"
+  },
+  "anthropic-aup": {
+   "url": "https://www.anthropic.com/legal/aup",
+   "effective": "2026-12-08"
+  },
+  "anthropic-ret": {
+   "url": "https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data",
+   "effective": ""
+  },
+  "gemini-terms": {
+   "url": "https://ai.google.dev/gemini-api/terms",
+   "effective": "2026-03-23"
+  },
+  "gemini-ret": {
+   "url": "https://ai.google.dev/gemini-api/docs/usage-policies",
+   "effective": ""
+  },
+  "mistral-terms": {
+   "url": "https://legal.mistral.ai/terms/commercial-terms-of-service",
+   "effective": "2026-09-25"
+  },
+  "deepseek-terms": {
+   "url": "https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html",
+   "effective": "2026-04-29"
+  },
+  "openrouter-terms": {
+   "url": "https://openrouter.ai/terms",
+   "effective": "2026-08-31"
+  },
+  "groq-terms": {
+   "url": "https://console.groq.com/docs/legal/services-agreement",
+   "effective": "2026-06-22"
+  },
+  "eleven-terms": {
+   "url": "https://elevenlabs.io/terms-of-use",
+   "effective": "2026-10-09"
+  },
+  "llama-lic": {
+   "url": "https://www.llama.com/llama3_3/license/",
+   "effective": ""
+  }
+ },
+ "rules": [
+  {
+   "provider": "openai",
+   "page": "openai-services",
+   "level": "STOP",
+   "when": {
+    "trains_model": "yes"
+   },
+   "rule": "No training a rival AI model on what it writes.",
+   "quote": "use Output to develop artificial intelligence models that compete with OpenAI's products and services",
+   "write": ""
+  },
+  {
+   "provider": "openai",
+   "page": "openai-usage",
+   "level": "DO",
+   "when": {
+    "high_stakes": [
+     "medical",
+     "other"
+    ]
+   },
+   "rule": "A person reviews before the AI acts on health, money, work, housing, legal or similar matters.",
+   "quote": "automation of high-stakes actions in sensitive areas without human review",
+   "write": "W5"
+  },
+  {
+   "provider": "openai",
+   "page": "openai-services",
+   "level": "DO",
+   "when": {
+    "minors": "yes"
+   },
+   "rule": "Under-age users need a parent's consent.",
+   "quote": "allow minors to use OpenAI Services without consent from their parent or guardian",
+   "write": "W4"
+  },
+  {
+   "provider": "openai",
+   "page": "openai-data",
+   "level": "DO",
+   "when": {},
+   "rule": "Your privacy page names OpenAI and the logs it keeps for up to 30 days.",
+   "quote": "abuse monitoring logs are generated for all API feature usage and retained for up to 30 days",
+   "write": "W3"
+  },
+  {
+   "provider": "openai",
+   "page": "openai-services",
+   "level": "KNOW",
+   "when": {},
+   "rule": "What it writes for you is yours.",
+   "quote": "OpenAI hereby assigns to Customer all OpenAI's right [...] in and to Output.",
+   "write": ""
+  },
+  {
+   "provider": "openai",
+   "page": "openai-data",
+   "level": "KNOW",
+   "when": {},
+   "rule": "API data does not train its models unless you opt in.",
+   "quote": "data sent to the OpenAI API is not used to train or improve OpenAI models (unless you explicitly opt in to share data with us)",
+   "write": ""
+  },
+  {
+   "provider": "anthropic",
+   "page": "anthropic-comm",
+   "level": "STOP",
+   "when": {
+    "trains_model": "yes"
+   },
+   "rule": "No building a rival product or training a rival model.",
+   "quote": "access the Services to build a competing product or service, including to train competing AI models or resell the Services except as expressly approved by Anthropic",
+   "write": ""
+  },
+  {
+   "provider": "anthropic",
+   "page": "anthropic-comm",
+   "level": "STOP",
+   "when": {
+    "resells": "yes"
+   },
+   "rule": "No reselling of the API as such without approval.",
+   "quote": "access the Services to build a competing product or service, including to train competing AI models or resell the Services except as expressly approved by Anthropic",
+   "write": ""
+  },
+  {
+   "provider": "anthropic",
+   "page": "anthropic-aup",
+   "level": "DO",
+   "when": {
+    "chatbot": "yes"
+   },
+   "rule": "The chat says it is an AI, at the start of each session or in the interface.",
+   "quote": "All consumer-facing chatbots or AI agents that communicate directly with external users must disclose to users that they are interacting with AI rather than a human.",
+   "write": "W1"
+  },
+  {
+   "provider": "anthropic",
+   "page": "anthropic-comm",
+   "level": "DO",
+   "when": {},
+   "rule": "You must tell users to check the facts it gives.",
+   "quote": "must notify its Users, that factual assertions in Outputs should not be relied upon without independently checking their accuracy",
+   "write": "W2"
+  },
+  {
+   "provider": "anthropic",
+   "page": "anthropic-aup",
+   "level": "DO",
+   "when": {
+    "high_stakes": [
+     "medical",
+     "other"
+    ]
+   },
+   "rule": "A qualified person reviews first, and the person concerned is told that AI was used.",
+   "quote": "A qualified person must meaningfully review a High-risk AI Recommendation",
+   "write": "W5"
+  },
+  {
+   "provider": "anthropic",
+   "page": "anthropic-ret",
+   "level": "DO",
+   "when": {},
+   "rule": "Your privacy page names Anthropic and the usual 30 days.",
+   "quote": "we automatically delete inputs and outputs on our backend within 30 days of receipt or generation",
+   "write": "W3"
+  },
+  {
+   "provider": "anthropic",
+   "page": "anthropic-comm",
+   "level": "KNOW",
+   "when": {},
+   "rule": "What it writes for you is yours.",
+   "quote": "Anthropic hereby assigns to Customer its right, title and interest (if any) in and to Outputs.",
+   "write": ""
+  },
+  {
+   "provider": "anthropic",
+   "page": "anthropic-comm",
+   "level": "KNOW",
+   "when": {},
+   "rule": "It may not train on what your product sends.",
+   "quote": "Anthropic may not train models on Customer Content from Services.",
+   "write": ""
+  },
+  {
+   "provider": "gemini",
+   "page": "gemini-terms",
+   "level": "STOP",
+   "when": {
+    "free": "yes",
+    "eu_users": "yes"
+   },
+   "rule": "The free quota may not serve users in the EEA, Switzerland or the UK. Turn on billing first.",
+   "quote": "You may use only Paid Services when making API Clients available to users in the European Economic Area, Switzerland [...] the United Kingdom.",
+   "write": ""
+  },
+  {
+   "provider": "gemini",
+   "page": "gemini-terms",
+   "level": "STOP",
+   "when": {
+    "minors": "yes"
+   },
+   "rule": "Not for a product that people under 18 are likely to use.",
+   "quote": "directed towards or is likely to be accessed by individuals under the age of 18",
+   "write": ""
+  },
+  {
+   "provider": "gemini",
+   "page": "gemini-terms",
+   "level": "STOP",
+   "when": {
+    "free": "yes",
+    "personal": "yes"
+   },
+   "rule": "No personal or confidential data through the free quota. People may read it.",
+   "quote": "Do not submit sensitive [...] personal information to the Unpaid Services.",
+   "write": ""
+  },
+  {
+   "provider": "gemini",
+   "page": "gemini-terms",
+   "level": "STOP",
+   "when": {
+    "high_stakes": "medical"
+   },
+   "rule": "No medical advice.",
+   "quote": "You may not use the Services in clinical practice, to provide medical advice",
+   "write": ""
+  },
+  {
+   "provider": "gemini",
+   "page": "gemini-terms",
+   "level": "STOP",
+   "when": {
+    "trains_model": "yes"
+   },
+   "rule": "No training a rival model.",
+   "quote": "You may not use the Services to develop models that compete with the Services",
+   "write": ""
+  },
+  {
+   "provider": "gemini",
+   "page": "gemini-ret",
+   "level": "DO",
+   "when": {},
+   "rule": "Your privacy page names Google and the 55 days it keeps data to catch abuse.",
+   "quote": "Google retains the following data for fifty-five (55) days",
+   "write": "W3"
+  },
+  {
+   "provider": "gemini",
+   "page": "gemini-terms",
+   "level": "KNOW",
+   "when": {},
+   "rule": "Google does not claim what it writes, and others may get the same text.",
+   "quote": "Google won't claim ownership over that content.",
+   "write": ""
+  },
+  {
+   "provider": "gemini",
+   "page": "gemini-terms",
+   "level": "KNOW",
+   "when": {
+    "free": "no"
+   },
+   "rule": "On the paid quota your data does not improve its products.",
+   "quote": "Google doesn't use your prompts [...] or responses to improve our products",
+   "write": ""
+  },
+  {
+   "provider": "mistral",
+   "page": "mistral-terms",
+   "level": "DO",
+   "when": {
+    "minors": "yes"
+   },
+   "rule": "Under-age users need a parent's consent, and no data of children under 13.",
+   "quote": "allow minors to use the Mistral AI Products without legally adequate consent from their parent or guardian",
+   "write": "W4"
+  },
+  {
+   "provider": "mistral",
+   "page": "mistral-terms",
+   "level": "DO",
+   "when": {},
+   "rule": "Open the training switch in your account. Some products train on your data until you opt out.",
+   "quote": "have not opted-out of training on a Mistral AI Product set to opt-in by default",
+   "write": "W3"
+  },
+  {
+   "provider": "mistral",
+   "page": "mistral-terms",
+   "level": "KNOW",
+   "when": {},
+   "rule": "What it writes for you is yours.",
+   "quote": "Mistral AI hereby assigns to Customer all right [...] in and to Output that Mistral AI may have.",
+   "write": ""
+  },
+  {
+   "provider": "mistral",
+   "page": "mistral-terms",
+   "level": "KNOW",
+   "when": {},
+   "rule": "Models marked labs or preview may train on your data whatever you chose.",
+   "quote": "Mistral AI may use Customer Data and Outputs generated from Labs or Preview Models to train its artificial intelligence models",
+   "write": ""
+  },
+  {
+   "provider": "deepseek",
+   "page": "deepseek-terms",
+   "level": "DO",
+   "when": {},
+   "rule": "You must say that AI wrote it and that it may be wrong.",
+   "quote": "You shall clearly disclose to your end users that the Output content is generated by AI, and may contain errors or omissions and are for reference only.",
+   "write": "W2"
+  },
+  {
+   "provider": "deepseek",
+   "page": "deepseek-terms",
+   "level": "DO",
+   "when": {},
+   "rule": "You, not DeepSeek, answer for your users' personal data. Its privacy policy does not cover them.",
+   "quote": "the processing rules for their collected personal information are not covered by this privacy policy",
+   "write": "W3"
+  },
+  {
+   "provider": "deepseek",
+   "page": "deepseek-terms",
+   "level": "KNOW",
+   "when": {},
+   "rule": "The law of the People's Republic of China governs disputes.",
+   "quote": "disputes under these Terms shall be governed by the laws of the People's",
+   "write": ""
+  },
+  {
+   "provider": "deepseek",
+   "page": "deepseek-terms",
+   "level": "KNOW",
+   "when": {},
+   "rule": "What it writes is yours, and training other models on it is allowed.",
+   "quote": "We assign any rights [...] in the Outputs of the Services to you",
+   "write": ""
+  },
+  {
+   "provider": "openrouter",
+   "page": "openrouter-terms",
+   "level": "STOP",
+   "when": {
+    "resells": "yes"
+   },
+   "rule": "No reselling of model access.",
+   "quote": "access the Site or Service for purposes of reselling API access to Models or otherwise developing a competing service",
+   "write": ""
+  },
+  {
+   "provider": "openrouter",
+   "page": "openrouter-terms",
+   "level": "DO",
+   "when": {},
+   "rule": "Check the terms of each model you call through it. They bind you too.",
+   "quote": "You are solely responsible for reviewing the Model Terms applicable to each Model before accessing or using that Model",
+   "write": ""
+  },
+  {
+   "provider": "openrouter",
+   "page": "openrouter-terms",
+   "level": "DO",
+   "when": {},
+   "rule": "Some models may keep or train on what users type. Pick the ones that do not.",
+   "quote": "Some Models may store or train on your Inputs for improving their own large language models",
+   "write": "W3"
+  },
+  {
+   "provider": "openrouter",
+   "page": "openrouter-terms",
+   "level": "KNOW",
+   "when": {},
+   "rule": "Who owns the text depends on the model, not on OpenRouter.",
+   "quote": "Your ownership rights in the Output are set forth in the Model Terms for each Model you use.",
+   "write": ""
+  },
+  {
+   "provider": "groq",
+   "page": "groq-terms",
+   "level": "STOP",
+   "when": {
+    "high_stakes": [
+     "medical",
+     "other"
+    ]
+   },
+   "rule": "Its terms exclude high risk activities. Read the definition before you go on.",
+   "quote": "access or use the Cloud Services or AI Model Services: (i) for High Risk Activities",
+   "write": ""
+  },
+  {
+   "provider": "groq",
+   "page": "groq-terms",
+   "level": "DO",
+   "when": {},
+   "rule": "Your privacy page names Groq. You can switch on zero data retention in its console.",
+   "quote": "Eligible Customers may enable Groq's zero data retention setting in the Console",
+   "write": "W3"
+  },
+  {
+   "provider": "groq",
+   "page": "groq-terms",
+   "level": "KNOW",
+   "when": {},
+   "rule": "What it writes for you is yours.",
+   "quote": "Customer retains all Intellectual Property Rights in Customer Data (including in Inputs and Outputs)",
+   "write": ""
+  },
+  {
+   "provider": "elevenlabs",
+   "page": "eleven-terms",
+   "level": "STOP",
+   "when": {
+    "free": "yes"
+   },
+   "rule": "The free plan is not for a business. A paid plan is.",
+   "quote": "you may only use the Services for non-commercial purposes",
+   "write": ""
+  },
+  {
+   "provider": "elevenlabs",
+   "page": "eleven-terms",
+   "level": "DO",
+   "when": {},
+   "rule": "Switch off training in Terms and Privacy, Data use. It is on until you do.",
+   "quote": "you may opt out of our use of your Content for training at any time by navigating to the 'Data use' menu",
+   "write": "W3"
+  },
+  {
+   "provider": "elevenlabs",
+   "page": "eleven-terms",
+   "level": "DO",
+   "when": {
+    "minors": "yes"
+   },
+   "rule": "People under 18 may not use it. Ask it in writing before under-age users reach it through your product.",
+   "quote": "If you are under 18 years of age (or the age of legal majority where you live), you may not use our Services",
+   "write": "W4"
+  },
+  {
+   "provider": "llama",
+   "page": "llama-lic",
+   "level": "DO",
+   "when": {},
+   "rule": "Llama 3.3: show the words Built with Llama and ship a copy of the licence.",
+   "quote": "prominently display \"Built with Llama\" on a related website, user interface, blogpost [...] product documentation",
+   "write": "W6"
+  },
+  {
+   "provider": "llama",
+   "page": "llama-lic",
+   "level": "KNOW",
+   "when": {},
+   "rule": "Llama 3.3 is not an open-source licence in the usual sense: above 700 million monthly users you ask Meta.",
+   "quote": "greater than 700 million monthly active users in the preceding calendar month",
+   "write": ""
+  }
+ ]
+}

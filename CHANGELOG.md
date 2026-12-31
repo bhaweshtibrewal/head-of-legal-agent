@@ -2,6 +2,16 @@
 
 All notable changes to Head of legal are listed here. Versions follow semantic versioning.
 
+## v0.5.0
+
+- New: `scripts/provider_rules.py` checks your product against the terms of nine AI providers (OpenAI, Anthropic, Gemini, Mistral,
+  DeepSeek, OpenRouter, Groq, ElevenLabs and Llama). It names what you break today, what your pages must say and what it still has
+  to ask. 42 rules, each with the exact sentence and link, read on 31 December 2026.
+- New: the same script tells you whether each quoted sentence is still in the page, from a copy you save. Tests included.
+- New: `references/ai-provider-rules.md` with the table and six ready texts.
+- Fixed: the AGPL row left out that the network duty is about a version you modified. It now quotes section 13.
+- Changed: a founder with no lawyer is the default. `SKILL.md` is half as long and gives a first result before it asks anything.
+
 ## v0.4.0
 
 - The worked example is corrected: what it says now follows from its own numbers and sources.

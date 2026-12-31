@@ -11,7 +11,7 @@
 
 Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 
-<a href="LICENSE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-licence-dark.svg"><img src="assets/badge-licence-light.svg" alt="Licence: APACHE-2.0" height="30"></picture></a> <a href="CHANGELOG.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-version-dark.svg"><img src="assets/badge-version-light.svg" alt="Version: 0.4.0" height="30"></picture></a> <a href="https://www.npmjs.com/package/bhaweshtibrewal-crew"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-mcp-dark.svg"><img src="assets/badge-mcp-light.svg" alt="Mcp: ON NPM" height="30"></picture></a> <a href="https://bhaweshtibrewal.com/ai-agents/head-of-legal-agent/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-site-dark.svg"><img src="assets/badge-site-light.svg" alt="Website of the crew" height="30"></picture></a>
+<a href="LICENSE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-licence-dark.svg"><img src="assets/badge-licence-light.svg" alt="Licence: APACHE-2.0" height="30"></picture></a> <a href="CHANGELOG.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-version-dark.svg"><img src="assets/badge-version-light.svg" alt="Version: 0.5.0" height="30"></picture></a> <a href="https://www.npmjs.com/package/bhaweshtibrewal-crew"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-mcp-dark.svg"><img src="assets/badge-mcp-light.svg" alt="Mcp: ON NPM" height="30"></picture></a> <a href="https://bhaweshtibrewal.com/ai-agents/head-of-legal-agent/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-site-dark.svg"><img src="assets/badge-site-light.svg" alt="Website of the crew" height="30"></picture></a>
 
 <h3><a href="#quick-install">Install</a> &nbsp;·&nbsp; <a href="https://github.com/bhaweshtibrewal/ai-agents">The whole AI crew</a></h3>
 
@@ -22,6 +22,19 @@ Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 **Head of Legal Agent** is a free, open-source AI agent skill. It answers legal questions from quoted sources with options and a one-line risk, keeps legal pages true and logs every decision. Process only, not legal advice. It works in any agent that loads the open Agent Skills format: Claude Code and the Claude apps, ChatGPT, Gemini, Codex, Cursor, GitHub Copilot and local agents (see [Use it with](#use-it-with)). An `AGENTS.md` copy covers other coding agents.
 
 ## What it does
+
+**You build on OpenAI, Claude or Gemini. Which of their rules do you break today?** You accepted them with the API key. Nine
+providers are read for you, each rule with its exact sentence and link:
+
+```text
+$ python3 scripts/provider_rules.py check --uses gemini,openai --free gemini --eu-users yes --personal yes
+STOP: your answers break these rules
+  gemini: The free quota may not serve users in the EEA, Switzerland or the UK. Turn on billing first.
+  gemini: No personal or confidential data through the free quota. People may read it.
+```
+
+Shortened. You also get what your pages must say, as ready text. Run it inside `skills/head-of-legal-agent/`. It does not see your
+code, a signed contract or a law. Terms read on 31 December 2026; the script checks a saved page for changes.
 
 <h3>It says what it could not check</h3>
 
@@ -60,22 +73,22 @@ Each decision is logged the same day with the words used and who follows up.
 <details>
 <summary><b>Everything it does, in full</b></summary>
 
-The skill turns your agent into an in-house head of legal. It:
+The skill answers legal questions for a founder with no lawyer on staff. It:
 
-1. Starts every question with a jurisdiction intake, then turns it into a sourced opinion with options, one recommendation and a one-line risk.
-2. Plans safe changes to public legal documents, with the notice owed and the dates that move.
-3. Checks each release for legal impact before it ships.
-4. Runs the intake of a request from an authority and escalates it to a human.
-5. Watches official sources for new law each month, with an optional trademark watch.
-6. Classifies open-source licences before a release and keeps the public document set true.
-7. Keeps a decision ledger and a one-page weekly legal review.
-8. **Self-setup.** On first use it reads `.crew/profile.md` and `.crew/head-of-legal-agent.md`, detects what it can and asks at most 5 questions with defaults (never a secret, never over your edits).
+1. Checks your product against the terms of nine AI providers: what stops you, what to do before launch, what to ask.
+2. Gives six ready texts: AI notice, accuracy notice, privacy page, age, human review and the Llama credit.
+3. Answers a question with the quoted source, two or three options, one pick and its risk.
+4. Plans a change to a live legal page, with the notice your own page promises.
+5. Classifies open-source licences before a release and says which page a feature touches.
+6. Runs the first steps when police, a court or a regulator asks for data.
+7. Keeps one line per decision.
+8. **Self-setup.** It reads `.crew/profile.md` and `.crew/head-of-legal-agent.md` if they exist and asks at most 3 questions with defaults (never a secret, never over your edits).
 
 **Not legal advice.** It gives process, checklists and first drafts. A qualified lawyer must review anything
 binding before a human approves it.
 
-The references folder holds an opinion template, a release check, an authority request checklist, a weekly
-review template, an open-source licence guide, the public document set and one filled worked example.
+The references folder holds the AI provider table, a licence guide, a checklist for authority requests, a release check, two
+templates and a worked example.
 
 </details>
 
@@ -108,18 +121,16 @@ Setup lines for other clients are in the [MCP server README](https://github.com/
 
 ## First run
 
-Install it and ask for a task. The first time, it looks for `.crew/profile.md` (facts every crew member shares) and
-`.crew/head-of-legal-agent.md` (this role's answers). If they are missing it detects what it can from your project, asks at most
-5 short questions with a default for each and shows what it will save before saving it. Say "skip" to use the
-defaults and get the task done now, or "reconfigure" later to change the answers. It never stores a secret (only the
-name of an environment variable) and never overwrites a line you edited.
+You get a first result from what you paste, before any question. Then the skill reads `.crew/profile.md` (shared by every crew
+member) and `.crew/head-of-legal-agent.md` if they exist, asks at most 3 short questions with defaults and offers to save the
+answers. Skip any question, or say "reconfigure" later. No secrets are stored.
 
 ## How it works
 
-1. The skill is one folder: `skills/head-of-legal-agent/SKILL.md` plus 7 reference files that load only when a step needs them.
+1. The skill is one folder: `skills/head-of-legal-agent/SKILL.md` plus 8 reference files that load only when a step needs them.
 2. The agent loads it when a request matches the skill's description, or when it is asked for by name.
 3. It follows the written workflow step by step and asks only for what is missing.
-4. The skill is plain Markdown: no binary, no background process and no account.
+4. The skill is Markdown and one small Python script (standard library, no network): no binary, no background process and no account.
 
 ## Rules it follows
 
@@ -141,6 +152,7 @@ From `SKILL.md`, word for word:
 
 The skill loads when a request looks like one of these:
 
+- "We build on Gemini and OpenAI. Anything in their terms we break?"
 - "Do we need to give customers notice before we move our database to another region?"
 - "Which legal pages must change when we ship this feature?"
 - "A government body emailed asking for a customer's data. What happens now?"
@@ -275,7 +287,9 @@ Installer commands change between versions. If one fails, check it against your 
 
 ```text
 skills/head-of-legal-agent/SKILL.md          the workflow (Agent Skills format)
-skills/head-of-legal-agent/references/playbooks, templates and checklists
+skills/head-of-legal-agent/references/       tables, templates and checklists
+skills/head-of-legal-agent/scripts/          the provider rules and the script that checks them
+tests/                            plain-assert tests (python3 tests/run_all.py)
 AGENTS.md                         the same workflow for other agents
 tools/check_repo.py               lint: leaks, ids, contact details, house style
 .claude-plugin/plugin.json        plugin manifest
@@ -294,6 +308,7 @@ CITATION.cff                      how to cite this repo
 export CHECK_BANNED_WORDS=path/to/banned-words.txt   # your own private list, one word per line, never committed
 python3 tools/check_repo.py --generic   # --generic: the video-study checks (post ids, view counts, captions) are off
 gitleaks detect --source .
+python3 tests/run_all.py   # the tests: standard library only, no network
 pip install skills-ref && agentskills validate skills/head-of-legal-agent   # the skills-ref package installs agentskills
 ```
 
