@@ -2,12 +2,12 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
-  <img src="assets/header-light.png" alt="Head of Legal Agent: Legal questions answered from quoted sources, not legal advice. A free, open-source AI agent by Bhawesh Tibrewal." width="100%">
+  <img src="assets/header-light.png" alt="Head of Legal Agent: Find out which rules of OpenAI, Claude or Gemini your product breaks today. A free, open-source AI agent by Bhawesh Tibrewal." width="100%">
 </picture>
 
 # Head of Legal Agent: AI legal operations agent
 
-<h3>The legal lead that quotes the exact words before it gives you options.</h3>
+<h3>Find out which rules of OpenAI, Claude or Gemini your product breaks today.</h3>
 
 Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 
@@ -15,7 +15,7 @@ Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 
 <h3><a href="#quick-install">Install</a> &nbsp;·&nbsp; <a href="https://github.com/bhaweshtibrewal/ai-agents">The whole AI crew</a></h3>
 
-<p><picture><source media="(max-width: 600px)" srcset="assets/demo-phone.svg"><img src="assets/demo.svg" alt="From the worked example: a question about moving a database, then the company's own clause and three options with a pick." width="100%"></picture></p>
+<p><picture><source media="(max-width: 600px)" srcset="assets/demo-phone.svg"><img src="assets/demo.svg" alt="A captured run of provider_rules.py: a product on the free Gemini quota breaks two rules, each shown with its exact words and link." width="100%"></picture></p>
 
 </div>
 
@@ -23,9 +23,17 @@ Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 
 ## What it does
 
+<h3>Options with their risk</h3>
+
+<img align="right" src="assets/row-1.svg" alt="Options with their risk: quoted from the worked example" width="470">
+
+You get the choices, one recommendation and what each can cost you.
+
+<br clear="all">
+
 <h3>It says what it could not check</h3>
 
-<img align="right" src="assets/row-1.svg" alt="It says what it could not check: quoted from the worked example" width="470">
+<img align="right" src="assets/row-2.svg" alt="It says what it could not check: quoted from the worked example" width="470">
 
 A rule it could not read is marked, not guessed. You also see what would change the advice.
 
@@ -33,7 +41,7 @@ A rule it could not read is marked, not guessed. You also see what would change 
 
 <h3>Open-source licences, sorted by risk</h3>
 
-<img align="right" src="assets/row-2.svg" alt="Open-source licences, sorted by risk: quoted from the worked example" width="470">
+<img align="right" src="assets/row-3.svg" alt="Open-source licences, sorted by risk: quoted from the worked example" width="470">
 
 Each dependency gets a class, so you know which ones need a decision before you ship.
 
@@ -41,17 +49,9 @@ Each dependency gets a class, so you know which ones need a decision before you 
 
 <h3>When the authorities write to you</h3>
 
-<img align="right" src="assets/row-3.svg" alt="When the authorities write to you: quoted from the worked example" width="470">
+<img align="right" src="assets/row-4.svg" alt="When the authorities write to you: quoted from the worked example" width="470">
 
 A calm first 15 minutes: log it, find the deadline and check the sender is real.
-
-<br clear="all">
-
-<h3>A record of who decided what</h3>
-
-<img align="right" src="assets/row-4.svg" alt="A record of who decided what: quoted from the worked example" width="470">
-
-Each decision is logged the same day with the words used and who follows up.
 
 <br clear="all">
 
@@ -89,6 +89,20 @@ binding before a human approves it.
 
 The references folder holds the AI provider table, a licence guide, a checklist for authority requests, a release check, two
 templates and a worked example.
+
+</details>
+
+<details>
+<summary><b>Repeat the runs on this page</b></summary>
+
+Every terminal on this page is a captured run of the files in this repo. Nothing in it was edited, long lines are only
+wrapped. To repeat them:
+
+```bash
+git clone https://github.com/bhaweshtibrewal/head-of-legal-agent
+cd head-of-legal-agent/skills/head-of-legal-agent
+python3 scripts/provider_rules.py check --uses gemini,openai --free gemini --eu-users yes --personal yes | head -12
+```
 
 </details>
 
