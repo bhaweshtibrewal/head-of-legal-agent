@@ -2,6 +2,12 @@
 
 All notable changes to Head of legal are listed here. Versions follow semantic versioning.
 
+## v0.5.1
+
+- The page has a new title: "Head of Legal: understand the legal risk before you ship". What it runs in stands in the first line under it.
+- New part "Make this agent better": how to report a wrong answer or change the text in the browser, without a terminal.
+- `tools/check_repo.py` is the crew's current copy.
+
 ## v0.5.0
 
 - New: `scripts/provider_rules.py` checks your product against the terms of nine AI providers (OpenAI, Anthropic, Gemini, Mistral,
