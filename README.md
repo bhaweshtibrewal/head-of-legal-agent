@@ -19,22 +19,9 @@ Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 
 </div>
 
-**Head of Legal Agent** is a free, open-source AI agent skill. It answers legal questions from quoted sources with options and a one-line risk, keeps legal pages true and logs every decision. Process only, not legal advice. It works in any agent that loads the open Agent Skills format: Claude Code and the Claude apps, ChatGPT, Gemini, Codex, Cursor, GitHub Copilot and local agents (see [Use it with](#use-it-with)). An `AGENTS.md` copy covers other coding agents.
+**Head of Legal Agent** is a free, open-source AI agent skill. It checks your product against the written terms of nine AI providers and shows the exact words of each rule you break. It also answers legal questions from quoted sources with options and a one-line risk, keeps legal pages true and logs every decision. Process only, not legal advice. It works in any agent that loads the open Agent Skills format: Claude Code and the Claude apps, ChatGPT, Gemini, Codex, Cursor, GitHub Copilot and local agents (see [Use it with](#use-it-with)). An `AGENTS.md` copy covers other coding agents.
 
 ## What it does
-
-**You build on OpenAI, Claude or Gemini. Which of their rules do you break today?** You accepted them with the API key. Nine
-providers are read for you, each rule with its exact sentence and link:
-
-```text
-$ python3 scripts/provider_rules.py check --uses gemini,openai --free gemini --eu-users yes --personal yes
-STOP: your answers break these rules
-  gemini: The free quota may not serve users in the EEA, Switzerland or the UK. Turn on billing first.
-  gemini: No personal or confidential data through the free quota. People may read it.
-```
-
-Shortened. You also get what your pages must say, as ready text. Run it inside `skills/head-of-legal-agent/`. It does not see your
-code, a signed contract or a law. Terms read on 31 December 2026; the script checks a saved page for changes.
 
 <h3>It says what it could not check</h3>
 
@@ -72,6 +59,19 @@ Each decision is logged the same day with the words used and who follows up.
 
 <details>
 <summary><b>Everything it does, in full</b></summary>
+
+**You build on OpenAI, Claude or Gemini. Which of their rules do you break today?** You accepted them with the API key. Nine
+providers are read for you, each rule with its exact sentence and link:
+
+```text
+$ python3 scripts/provider_rules.py check --uses gemini,openai --free gemini --eu-users yes --personal yes
+STOP: your answers break these rules
+  gemini: The free quota may not serve users in the EEA, Switzerland or the UK. Turn on billing first.
+  gemini: No personal or confidential data through the free quota. People may read it.
+```
+
+Shortened. You also get what your pages must say, as ready text. Run it inside `skills/head-of-legal-agent/`. It does not see your
+code, a signed contract or a law. Terms read on 31 December 2026; the script checks a saved page for changes.
 
 The skill answers legal questions for a founder with no lawyer on staff. It:
 
@@ -209,7 +209,7 @@ mkdir -p ~/.agents/skills && cp -R head-of-legal-agent/skills/head-of-legal-agen
 
 ### What is Head of Legal Agent?
 
-Head of Legal Agent is a free, open-source AI agent skill published as part of Bhawesh Tibrewal's AI Crew. It answers legal questions from quoted sources with options and a one-line risk, keeps legal pages true and logs every decision. Process only, not legal advice.
+Head of Legal Agent is a free, open-source AI agent skill published as part of Bhawesh Tibrewal's AI Crew. It checks your product against the written terms of nine AI providers and shows the exact words of each rule you break. It also answers legal questions from quoted sources with options and a one-line risk, keeps legal pages true and logs every decision. Process only, not legal advice.
 
 ### Is Head of Legal Agent a Claude skill?
 
