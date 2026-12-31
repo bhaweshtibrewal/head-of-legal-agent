@@ -1,6 +1,6 @@
 # Head of Legal Agent
 
-> Head of Legal Agent: AI legal operations agent, an AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. It answers legal questions by quoting the governing text, then gives options, one recommendation and the risk in one line. Free under Apache-2.0.
+> Head of Legal Agent: AI legal operations agent, an AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. Find out which rules of OpenAI, Claude or Gemini your product breaks today. Quotes the source, gives options with one recommendation and its risk and logs each decision. Not legal advice: a lawyer reviews anything binding. Free under Apache-2.0.
 
 Head of Legal Agent is part of Bhawesh Tibrewal's AI Crew (https://github.com/bhaweshtibrewal/ai-agents).
 Made by Bhawesh Tibrewal. Source: https://github.com/bhaweshtibrewal/head-of-legal-agent. Apache-2.0. See NOTICE.
