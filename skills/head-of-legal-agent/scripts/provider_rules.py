@@ -14,6 +14,7 @@ Exit code: 0 nothing to stop or do, 1 something to stop, do or answer, 2 bad inp
 """
 import argparse
 import datetime
+import html
 import json
 import pathlib
 import re
@@ -153,7 +154,7 @@ def cmd_verify(args, data):
         text = raw.decode("utf-16" if raw[:2] in (b"\xff\xfe", b"\xfe\xff") else "utf-8-sig")
     except (OSError, UnicodeDecodeError) as exc:
         die(f"cannot read {args.file} as text ({type(exc).__name__}). Open the page, copy all of it and save it as .txt")
-    text = fold(re.sub(r"<[^>]+>", " ", text))
+    text = fold(html.unescape(re.sub(r"<[^>]+>", " ", text)))
     if len(text.split()) < 200:
         die(f"{args.file} has {len(text.split())} words. That is not the whole page, so nothing was checked.")
     gone = 0

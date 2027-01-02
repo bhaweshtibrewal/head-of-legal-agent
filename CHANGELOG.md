@@ -2,6 +2,10 @@
 
 All notable changes to Head of legal are listed here. Versions follow semantic versioning.
 
+## v0.5.3
+
+- Fixed: `provider_rules.py verify` on a page saved as HTML said "NOT FOUND" for a sentence with an apostrophe or a hard space, although it was there.
+
 ## v0.5.2
 
 - The public text no longer names specific AI tools: it says any AI assistant or agent.

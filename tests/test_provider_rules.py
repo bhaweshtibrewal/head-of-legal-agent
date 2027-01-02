@@ -96,3 +96,12 @@ def test_verify_never_passes_on_a_stub():
     assert run("verify", "--page", "anthropic-comm", saved("Please enable JavaScript"))[0] == 2
     assert run("verify", "--page", "anthropic-comm", "no-such-file.txt")[0] == 2
     assert run("verify", "--page", "nothing", saved("x"))[0] == 2
+
+
+# Found in the script sweep of 2 January 2027. This failed before v0.5.3.
+def test_a_page_saved_as_html_is_read_as_its_words():
+    quotes = [r["quote"] for r in DATA["rules"] if r["page"] == "openai-services"]
+    assert any("'" in q for q in quotes)
+    page = "<p>" + "</p><p>".join(q.replace("&", "&amp;").replace("'", "&#x27;").replace(" ", "&nbsp;", 1).replace("[...]", "x") for q in quotes) + "</p>" + " word" * 300
+    code, out = run("verify", "--page", "openai-services", saved(page))
+    assert code == 0, out

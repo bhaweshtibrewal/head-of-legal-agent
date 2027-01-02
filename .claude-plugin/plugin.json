@@ -1,7 +1,7 @@
 {
   "name": "head-of-legal-agent",
   "description": "Use when a legal question comes up in a small software company: what the terms of your AI provider force you to do or forbid, whether customers need notice before a change, which legal pages a new feature affects, what to do when the police or a regulator asks for customer data, whether an open-source licence such as GPL or AGPL is safe to ship or what a new law means for you. Also for a legal check before a release, a legal review and a trademark watch. Quotes the source, gives options with one recommendation and its risk and logs each decision. Not legal advice: a lawyer reviews anything binding. Not for marking up contracts (use contracts-manager-agent) or running deadlines and evidence (use compliance-manager-agent).",
-  "version": "0.5.2",
+  "version": "0.5.3",
   "author": {
     "name": "Bhawesh Tibrewal"
   },
